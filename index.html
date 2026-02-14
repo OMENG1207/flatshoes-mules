@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flatshoes Mules Pita - Elegan & Nyaman</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg-dark: #0f0f0f;
+      --gold: #d4af37;
+      --gold-light: #e8c97e;
+      --text-light: #f5f5f5;
+      --text-gold: #d4af37;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg-dark);
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header {
+      text-align: center;
+      padding: 40px 0 20px;
+    }
+    .hero-img {
+      width: 100%;
+      max-height: 90vh;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+    .section {
+      padding: 60px 0;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.2rem;
+      color: var(--gold);
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      color: var(--gold);
+      margin-bottom: 25px;
+      text-align: center;
+    }
+    .subtitle {
+      font-size: 1.3rem;
+      color: var(--gold-light);
+      margin-bottom: 30px;
+      text-align: center;
+    }
+    .desc {
+      max-width: 800px;
+      margin: 0 auto 40px;
+      font-size: 1.1rem;
+      text-align: center;
+    }
+    .highlight {
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .feature-item {
+      background: rgba(30,30,30,0.7);
+      padding: 30px;
+      border-radius: 12px;
+      border: 1px solid var(--gold);
+      text-align: center;
+      transition: all 0.3s;
+    }
+    .feature-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 30px rgba(212,175,55,0.2);
+    }
+    .feature-item::before {
+      content: "✔";
+      display: block;
+      font-size: 2.5rem;
+      color: var(--gold);
+      margin-bottom: 15px;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin: 40px 0;
+    }
+    .gallery img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 12px;
+      border: 2px solid var(--gold-light);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+    }
+    .variants {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      margin: 50px 0;
+    }
+    .variant-card {
+      text-align: center;
+      max-width: 320px;
+    }
+    .variant-card img {
+      width: 100%;
+      border-radius: 16px;
+      border: 3px solid var(--gold);
+      margin-bottom: 15px;
+      box-shadow: 0 10px 30px rgba(212,175,55,0.15);
+    }
+    .variant-label {
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 1px;
+    }
+    .testimonials {
+      background: linear-gradient(to bottom, #111, #1a1a1a);
+      padding: 60px 0;
+      text-align: center;
+    }
+    .testimonial {
+      max-width: 700px;
+      margin: 0 auto 50px;
+      font-style: italic;
+      font-size: 1.15rem;
+      padding: 0 20px;
+    }
+    .author {
+      margin-top: 15px;
+      font-style: normal;
+      color: var(--gold-light);
+      font-weight: 500;
+    }
+    .promo-timer {
+      background: linear-gradient(135deg, #1a1a1a, #000);
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 40px 20px;
+      text-align: center;
+      max-width: 800px;
+      margin: 50px auto;
+      box-shadow: 0 0 40px rgba(212,175,55,0.3);
+    }
+    .promo-timer h3 {
+      color: #ff4d4d;
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+    }
+    .countdown {
+      font-size: 2.8rem;
+      font-weight: bold;
+      color: var(--gold);
+      letter-spacing: 4px;
+      margin: 20px 0;
+    }
+    .note {
+      background: rgba(30,30,30,0.8);
+      padding: 30px;
+      border-radius: 12px;
+      border: 1px solid var(--gold-light);
+      max-width: 900px;
+      margin: 40px auto;
+      text-align: center;
+      font-size: 1.05rem;
+    }
+    .pricing {
+      text-align: center;
+      padding: 60px 0;
+      background: linear-gradient(to bottom, #0a0a0a, #111);
+    }
+    .promo-title {
+      font-size: 2.8rem;
+      color: #ffcc00;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+    }
+    .price-promo {
+      font-size: 4.5rem;
+      font-weight: bold;
+      color: var(--gold);
+      margin: 20px 0;
+    }
+    .price-normal {
+      font-size: 2.2rem;
+      color: #aaa;
+      text-decoration: line-through;
+      margin: 10px 0;
+    }
+    .hemat {
+      font-size: 2rem;
+      color: #ff4d4d;
+      font-weight: 600;
+      margin: 15px 0;
+    }
+    .promo-img-container {
+      position: relative;
+      text-align: center;
+      margin: 50px 0;
+    }
+    .promo-img {
+      width: 100%;
+      max-width: 700px;
+      border-radius: 16px;
+      border: 4px solid var(--gold);
+      box-shadow: 0 15px 50px rgba(0,0,0,0.7);
+    }
+    .promo-badge {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #ff3333;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      padding: 15px 30px;
+      border-radius: 50px;
+      transform: rotate(-15deg);
+      box-shadow: 0 8px 25px rgba(255,51,51,0.5);
+      border: 4px solid white;
+      z-index: 10;
+    }
+    .order-section {
+      padding: 60px 0;
+      text-align: center;
+    }
+    .order-section h2 {
+      margin-bottom: 40px;
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      h1 { font-size: 2.5rem; }
+      h2 { font-size: 2rem; }
+      .price-promo { font-size: 3.5rem; }
+      .promo-badge { font-size: 1.8rem; padding: 10px 20px; top: 10px; right: 10px; }
+      .gallery img, .promo-img { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Gambar Utama -->
+  <header>
+    <img src="https://down-id.img.susercontent.com/file/id-11134207-8224o-mhjfxc9p24g8c5.webp" alt="Flatshoes Mules Pita" class="hero-img"/>
+  </header>
+
+  <!-- 2. Judul & Deskripsi -->
+  <section class="section">
+    <div class="container">
+      <h1>FLATSHOES MULES PITA</h1>
+      <div class="subtitle">👠 Simple • Elegan • Nyaman</div>
+      <div class="desc">
+        Tampil manis dan stylish setiap langkah dengan Flatshoes Mules Pita 👠✨<br><br>
+        Desain simpel dengan aksen pita cantik memberikan sentuhan feminin dan elegan, cocok untuk daily hingga acara santai.<br>
+        Menggunakan bahan kulit sintetis berkualitas yang lembut dan nyaman dipakai. Dilengkapi sol non-slip sehingga lebih aman dan stabil saat berjalan.<br><br>
+        <span class="highlight">Pilihan Warna:</span> 🎨 Hitam | Cream | Brown<br><br>
+        Mudah dipakai (slip on) dan cocok dipadukan dengan berbagai outfit favoritmu 🤍<br><br>
+        <strong>📏 SIZE CHART</strong><br>
+        Size 36 ± 23 cm<br>
+        Size 37 ± 23.5 cm<br>
+        Size 38 ± 24 cm<br>
+        Size 39 ± 24.5 cm<br>
+        Size 40 ± 25 cm<br><br>
+        <strong>📌 Tips ukur kaki:</strong> Ukur dari tumit sampai ujung jari terpanjang, lalu sesuaikan dengan size chart di atas agar pas & nyaman.
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Detail & Keunggulan -->
+  <section class="section">
+    <div class="container">
+      <h2>Keunggulan Produk</h2>
+      <div class="features">
+        <div class="feature-item">Desain mules slip on – praktis dipakai</div>
+        <div class="feature-item">Aksen pita cantik & feminin</div>
+        <div class="feature-item">Kulit sintetis – lembut & nyaman</div>
+        <div class="feature-item">Sol non-slip – anti licin & stabil</div>
+        <div class="feature-item">Cocok untuk daily & casual look</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Detail Produk (Gambar + Keterangan) -->
+  <section class="section">
+    <div class="container">
+      <h2>Detail Produk</h2>
+      <div class="gallery">
+        <div>
+          <img src="https://down-id.img.susercontent.com/file/id-11134207-8224o-mhjfxc9p0pvsc9.webp" alt="Detail Flatshoes Mules Pita"/>
+          <p style="text-align:center; margin-top:15px; color:var(--gold-light);">Aksen pita elegan & detail jahitan premium</p>
+        </div>
+        <div>
+          <img src="https://down-id.img.susercontent.com/file/id-11134207-8224z-mhjfpgxiaa69d1.webp" alt="Detail Sol & Material"/>
+          <p style="text-align:center; margin-top:15px; color:var(--gold-light);">Sol non-slip tebal & bahan kulit sintetis lembut</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Varian Warna -->
+  <section class="section">
+    <div class="container">
+      <h2>Pilihan Warna</h2>
+      <div class="variants">
+        <div class="variant-card">
+          <img src="https://down-id.img.susercontent.com/file/id-11134207-82252-mhjfxcbje1vp10@resize_w450_nl.webp" alt="Hitam"/>
+          <div class="variant-label">HITAM</div>
+        </div>
+        <div class="variant-card">
+          <img src="https://down-id.img.susercontent.com/file/id-11134207-8224p-mhjfxcbjfgg5ae@resize_w450_nl.webp" alt="Cream"/>
+          <div class="variant-label">CREAM</div>
+        </div>
+        <div class="variant-card">
+          <img src="https://down-id.img.susercontent.com/file/id-11134207-82251-mhjfxcbjgv0lc5@resize_w450_nl.webp" alt="Brown"/>
+          <div class="variant-label">BROWN</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Testimoni -->
+  <section class="testimonials">
+    <div class="container">
+      <h2>Apa Kata Pelanggan Kami</h2>
+      <div class="testimonial">
+        “Mulesnya cantik banget, pita-nya bikin tampilan jadi lebih feminin! Nyaman dipakai seharian, nggak bikin kaki pegel. Warna cream-nya elegan, cocok buat ke kantor atau hangout. Worth it banget!”
+        <div class="author">— Rina S., Jakarta</div>
+      </div>
+      <div class="testimonial">
+        “Aku beli warna hitam, kualitas materialnya bagus, solnya anti slip beneran, udah jatuh beberapa kali tetep aman. Slip on-nya pas, nggak gampang copot. Rekomendasi buat yang suka sepatu simpel tapi classy!”
+        <div class="author">— Dewi P., Surabaya</div>
+      </div>
+      <div class="testimonial">
+        “Cocok banget buat daily use, ringan dan empuk. Aku ambil size 38 pas banget. Pita-nya lucu, bikin outfit basic jadi lebih kece. Bakal beli lagi warna brown!”
+        <div class="author">— Nadia A., Bandung</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Timer Promo -->
+  <div class="promo-timer">
+    <h3>⚠️ PROMO SPESIAL HARI INI SAJA ⚠️</h3>
+    <p style="font-size:1.4rem; margin-bottom:20px;">Harga akan kembali normal setelah promo berakhir!</p>
+    <div class="countdown">00 : 12 : 45 : 59</div>
+    <p style="font-size:1.2rem; color:#ffcc00;">Waktu tersisa sebelum harga naik kembali ke Rp215.000</p>
+  </div>
+
+  <!-- 8. Note Pemesanan -->
+  <div class="note">
+    <strong>Catatan Penting Pemesanan & Pengiriman:</strong><br><br>
+    • Pengiriman 2 - 4 Hari Setelah Pemesanan<br>
+    • Mohon Isi Alamat Dengan Lengkap<br>
+    • 100% Product Original
+  </div>
+
+  <!-- 9. Harga -->
+  <section class="pricing">
+    <div class="container">
+      <div class="promo-title">PROMO SPESIAL HARI INI</div>
+      <p style="font-size:1.4rem; margin:20px 0;">Dapatkan Diskon Spesial Untuk Hari Ini Saja<br>Harga Akan Kembali Normal Setelah Promo Berakhir</p>
+      <div class="price-promo">Rp 175.000</div>
+      <div class="price-normal">Rp 215.000</div>
+      <div class="hemat">Anda Hemat Rp 40.000!</div>
+    </div>
+  </section>
+
+  <!-- 10. Gambar di atas Form -->
+  <section class="section">
+    <div class="container">
+      <div class="promo-img-container">
+        <img src="https://down-id.img.susercontent.com/file/id-11134207-8224s-mhjfxcbadkoye0.webp" alt="Promo Flatshoes" class="promo-img"/>
+        <div class="promo-badge">DISKON<br>19%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Form Pemesanan -->
+  <section class="order-section">
+    <div class="container">
+      <h2>Klik Untuk Pemesanan Sekarang</h2>
+      <!-- Embed OrderOnline -->
+      <!-- OrderOnline Embed Code - v8.0.2 -->
+      <div class="ooef">
+        <form class="orderonline-embed-form" data-username="vita" data-product-slug="flatshoes-mules-pita" data-product-id="699080ac9389fda36f04edfe" id="oo-embed-form-flatshoes-mules-pita-9531" data-origin="orderonline">
+          <div class="ooef-loader">
+            <style>
+              /* CSS loader sudah ada di embed, biarkan tetap */
+            </style>
+            <div aria-live="polite" role="status"><div>Loading...</div></div>
+          </div>
+        </form>
+      </div>
+      <script>
+        // Script embed asli (sudah kamu berikan, biarkan utuh)
+        if (typeof xLogError != 'function') { var xLogError = function (error) { var req = new XMLHttpRequest(); var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack }); var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error'; req.open('POST', 'https://api.orderonline.id/log', true); req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded'); req.send(params); }; } try { if (typeof xEmbedScript != 'function') { var xEmbedScript = function () { !function(w, d, e, v, id, t, s) { if (d.getElementById(id)) return; t = d.createElement(e);t.async = !0;t.src = v;t.id = id; s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.2', 'oo-embed-js'); }; } if (typeof xEmbedInit != 'function') { var xEmbedInit = function (w, n) { if (w.ooe) return; n = w.ooe = function() { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!w._ooe) w._ooe = n; n.push = n;n.loaded = !0;n.version = '8.0.2';n.queue = []; }; } xEmbedInit(window); ooe('setup', 'redirect', 'https://vita.orderonline.id'); ooe('init', '5f1a8627a9bf8058b0424f32', '699080ac9389fda36f04edfe', '699080ac9389fda36f04edff', 'oo-embed-form-flatshoes-mules-pita-9531', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":false,"triggerGtm":false}); if (!window.jQuery) { !function(w, d, e, v, id, t, s) { if (d.getElementById(id)) return; t = d.createElement(e);t.async = !0;t.src = v;t.id = id; t.addEventListener('load', xEmbedScript); s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery'); } else { xEmbedScript(); } } catch (e) { xLogError(e); throw e; }
+      </script>
+      <!-- End OrderOnline Embed Code -->
+    </div>
+  </section>
+
+</body>
+</html>
